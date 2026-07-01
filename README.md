@@ -62,6 +62,10 @@ El modelo de MediaPipe ya está en `models\gesture_recognizer.task`.
 | `camera_index` / `camera_backend` | Qué cámara usar (`dshow`, `msmf`, `any`) | — | — |
 | `show_preview` | Ventana con la imagen y el esqueleto de la mano | Útil para calibrar; poné `false` para uso diario | — |
 
+## Licencia
+
+MIT — ver [LICENSE](LICENSE). El modelo `gesture_recognizer.task` es de Google (MediaPipe), licencia Apache 2.0.
+
 ## Nota sobre Facebook
 
 Los swipes horizontales mandan `←`/`→`. Si Facebook Reels en tu navegador no responde a las flechas, avisame y agregamos un perfil que detecte la ventana activa y haga clic en el botón "siguiente".
