@@ -1,0 +1,5 @@
+mediapipe>=0.10.35
+opencv-python>=4.13
+pynput>=1.7
+pillow>=12
+

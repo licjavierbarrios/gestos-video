@@ -1,0 +1,24 @@
+{
+  "camera_index": 1,
+  "camera_backend": "dshow",
+  "frame_width": 1280,
+  "frame_height": 720,
+  "mirror": true,
+  "show_preview": true,
+  "hotkey_toggle": "<ctrl>+<alt>+g",
+  "swipe": {
+    "min_displacement_hands": 2.5,
+    "max_duration_s": 0.45,
+    "cooldown_s": 1.0,
+    "require_open_palm": true,
+    "dominance_ratio": 1.5
+  },
+  "fist": {
+    "confirm_frames": 8,
+    "cooldown_s": 1.2
+  },
+  "volume": {
+    "confirm_frames": 6,
+    "repeat_interval_s": 0.15
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "fonts": {
+    "text": ["Inter-Regular.ttf", "Inter.ttf", "segoeui.ttf", "Roboto-Regular.ttf"],
+    "bold": ["Inter-SemiBold.ttf", "Inter-Bold.ttf", "seguisb.ttf", "segoeuib.ttf", "Roboto-Bold.ttf"],
+    "icon": ["seguiemj.ttf", "seguisym.ttf", "segoeui.ttf"]
+  },
+  "status_panel": {
+    "bg_rgba": [0, 0, 0, 115],
+    "corner_radius": 14,
+    "padding_x": 16,
+    "padding_y": 12,
+    "margin_x": 12,
+    "margin_y": 12,
+    "line_spacing": 6,
+    "title_size": 21,
+    "subtitle_size": 16,
+    "title_rgb": [255, 255, 255],
+    "subtitle_rgb": [205, 205, 210],
+    "dot_radius": 7,
+    "dot_gap": 10,
+    "active_rgb": [80, 220, 100],
+    "paused_rgb": [235, 80, 80],
+    "active_text": "ACTIVO",
+    "paused_text": "PAUSADO"
+  },
+  "action_panel": {
+    "bg_rgba": [0, 0, 0, 130],
+    "corner_radius": 24,
+    "padding_x": 32,
+    "padding_y": 22,
+    "icon_size": 96,
+    "label_size": 28,
+    "label_rgb": [255, 255, 255],
+    "gap": 10,
+    "center_y_ratio": 0.42
+  },
+  "animation": {
+    "pop_ms": 300,
+    "pop_start_scale": 0.8,
+    "pop_peak_scale": 1.1,
+    "fade_in_ms": 100,
+    "hold_ms": 800,
+    "fade_out_ms": 350
+  },
+  "actions": {
+    "pausa":          { "icon": "✊", "label": "Pausa" },
+    "swipe_abajo":    { "icon": "⬇", "label": "Siguiente" },
+    "swipe_arriba":   { "icon": "⬆", "label": "Anterior" },
+    "swipe_derecha":  { "icon": "➡", "label": "Siguiente" },
+    "swipe_izquierda":{ "icon": "⬅", "label": "Anterior" },
+    "volumen_mas":    { "icon": "🔊", "label": "Volumen +" },
+    "volumen_menos":  { "icon": "🔉", "label": "Volumen −" }
+  }
+}
